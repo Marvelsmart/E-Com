@@ -1,0 +1,14 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "typescript.Check.tscVersion": false,
+  "typescript.implicitProjectConfig.jsx": "react-jsx",
+  "typescript.implicitProjectConfig.target": "ES2020",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "liveServer.settings.multiRootWorkspaceName": "E-commerce"
+}
